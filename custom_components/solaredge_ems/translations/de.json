@@ -1,0 +1,271 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Energiequellen",
+        "data": {
+          "grid_entity": "Sensor Netzleistung",
+          "grid_positive": "Ein positiver Netzwert bedeutet",
+          "battery_entity": "Sensor Batterieleistung",
+          "battery_positive": "Ein positiver Batteriewert bedeutet",
+          "soc_entity": "Ladestand der Batterie (optional)",
+          "solar_entity": "PV-Leistung (optional)",
+          "phases": "Netzanschluss",
+          "main_fuse": "Hauptsicherung je Phase",
+          "current_l1": "Strom L1 (optional)",
+          "current_l2": "Strom L2 (optional)",
+          "current_l3": "Strom L3 (optional)"
+        }
+      },
+      "prices": {
+        "title": "Preise und Batterie",
+        "data": {
+          "price_entity": "Preissensor mit Preisliste",
+          "energyzero_entry": "Oder: EnergyZero-Integration",
+          "price_incl_vat": "Preissensor ist bereits der Endpreis",
+          "price_costs": "Zusatzkosten je kWh",
+          "price_vat": "MwSt.",
+          "battery_capacity": "Nutzbare Batteriekapazität",
+          "charge_kw": "Maximale Batterieleistung",
+          "efficiency": "Wirkungsgrad Laden/Entladen",
+          "min_soc": "Batteriereserve",
+          "min_profit": "Mindestgewinn je kWh"
+        }
+      },
+      "behaviour": {
+        "title": "Verhalten",
+        "data": {
+          "charge_threshold": "Batterie lädt ab",
+          "discharge_threshold": "Batterie entlädt ab",
+          "surplus_threshold": "Netzschwelle für Bezug oder Überschuss",
+          "full_soc": "Batterie gilt als voll ab",
+          "stable_minutes": "Zustand muss stabil sein für",
+          "protect_battery": "Batterie bei Garantieläufen schützen",
+          "discharge_limit_entity": "Entladegrenze der Batterie (für den Schutz)"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Bereits eingerichtet"
+    }
+  },
+  "options": {
+    "step": {
+      "user": {
+        "title": "Energiequellen",
+        "data": {
+          "grid_entity": "Sensor Netzleistung",
+          "grid_positive": "Ein positiver Netzwert bedeutet",
+          "battery_entity": "Sensor Batterieleistung",
+          "battery_positive": "Ein positiver Batteriewert bedeutet",
+          "soc_entity": "Ladestand der Batterie (optional)",
+          "solar_entity": "PV-Leistung (optional)",
+          "phases": "Netzanschluss",
+          "main_fuse": "Hauptsicherung je Phase",
+          "current_l1": "Strom L1 (optional)",
+          "current_l2": "Strom L2 (optional)",
+          "current_l3": "Strom L3 (optional)"
+        }
+      },
+      "prices": {
+        "title": "Preise und Batterie",
+        "data": {
+          "price_entity": "Preissensor mit Preisliste",
+          "energyzero_entry": "Oder: EnergyZero-Integration",
+          "price_incl_vat": "Preissensor ist bereits der Endpreis",
+          "price_costs": "Zusatzkosten je kWh",
+          "price_vat": "MwSt.",
+          "battery_capacity": "Nutzbare Batteriekapazität",
+          "charge_kw": "Maximale Batterieleistung",
+          "efficiency": "Wirkungsgrad Laden/Entladen",
+          "min_soc": "Batteriereserve",
+          "min_profit": "Mindestgewinn je kWh"
+        }
+      },
+      "behaviour": {
+        "title": "Verhalten",
+        "data": {
+          "charge_threshold": "Batterie lädt ab",
+          "discharge_threshold": "Batterie entlädt ab",
+          "surplus_threshold": "Netzschwelle für Bezug oder Überschuss",
+          "full_soc": "Batterie gilt als voll ab",
+          "stable_minutes": "Zustand muss stabil sein für",
+          "protect_battery": "Batterie bei Garantieläufen schützen",
+          "discharge_limit_entity": "Entladegrenze der Batterie (für den Schutz)"
+        }
+      }
+    }
+  },
+  "config_subentries": {
+    "consumer": {
+      "entry_type": "Verbraucher",
+      "initiate_flow": {
+        "user": "Verbraucher hinzufügen",
+        "reconfigure": "Verbraucher ändern"
+      },
+      "step": {
+        "user": {
+          "title": "Verbraucher",
+          "data": {
+            "name": "Name",
+            "type": "Typ",
+            "priority": "Priorität (1 zuerst)",
+            "power": "Erwartete Leistung",
+            "phase": "Angeschlossen an",
+            "self_limiting": "Überwacht die Hauptsicherung selbst"
+          }
+        },
+        "on_off": {
+          "title": "Ein/Aus",
+          "data": {
+            "entity": "Zu steuernde Entität"
+          }
+        },
+        "mode": {
+          "title": "Modus",
+          "data": {
+            "entity": "Zu steuernde Entität",
+            "run_option": "Option zum Einschalten",
+            "stop_option": "Option zum Stoppen"
+          }
+        },
+        "setpoint": {
+          "title": "Sollwert",
+          "data": {
+            "entity": "Zu steuernde Entität",
+            "boost_value": "Wert im Betrieb",
+            "normal_value": "Normalwert",
+            "hvac_mode": "Klimamodus (optional)",
+            "off_on_stop": "Klima beim Stoppen ausschalten"
+          }
+        },
+        "rules": {
+          "title": "Regeln",
+          "data": {
+            "run_cheap": "Bei günstigem Strom laufen",
+            "run_solar": "Bei PV-Überschuss laufen",
+            "min_on": "Mindestlaufzeit",
+            "min_off": "Mindestpause",
+            "stop_manual": "Auch manuell Gestartetes stoppen",
+            "available_entity": "Nur verfügbar, wenn diese Entität (optional)",
+            "available_state": "diesen Zustand hat",
+            "ready_times": "Fertig bis (z. B. 06:00, 20:00)",
+            "weekdays": "An diesen Tagen",
+            "max_runtime": "Maximal benötigte Laufzeit",
+            "target_entity": "Zielsensor (optional)",
+            "target_value": "Fertig bei diesem Wert",
+            "capacity_kwh": "Kapazität, falls Ziel in Prozent",
+            "power_entity": "Leistungssensor (optional)",
+            "probe_seconds": "Voll-Prüfung nach (0 = aus)",
+            "probe_power": "Voll bei Verbrauch unter",
+            "probe_hours": "Erneut prüfen nach",
+            "start_action": "Zusatzaktion beim Start, z. B. Gerät wecken (optional)",
+            "action_delay": "Verzögerung vor der Aktion",
+            "stop_action": "Zusatzaktion beim Stoppen (optional)"
+          }
+        }
+      },
+      "error": {
+        "invalid_time": "HH:MM verwenden, durch Kommas getrennt"
+      },
+      "abort": {
+        "reconfigure_successful": "Gespeichert"
+      }
+    }
+  },
+  "selector": {
+    "grid_positive": {
+      "options": {
+        "export": "Einspeisung",
+        "import": "Bezug"
+      }
+    },
+    "battery_positive": {
+      "options": {
+        "charging": "Laden",
+        "discharging": "Entladen"
+      }
+    },
+    "phases": {
+      "options": {
+        "1": "1 Phase",
+        "3": "3 Phasen"
+      }
+    },
+    "phase": {
+      "options": {
+        "all": "1-phasig oder alle Phasen",
+        "l1": "L1",
+        "l2": "L2",
+        "l3": "L3"
+      }
+    },
+    "type": {
+      "options": {
+        "on_off": "Ein/Aus-Schalter",
+        "mode": "Auswahlliste (Modi)",
+        "setpoint": "Sollwert (Klima oder Zahl)"
+      }
+    },
+    "hvac_mode": {
+      "options": {
+        "heat": "Heizen",
+        "cool": "Kühlen",
+        "heat_cool": "Heizen/Kühlen",
+        "auto": "Auto",
+        "dry": "Entfeuchten"
+      }
+    },
+    "weekdays": {
+      "options": {
+        "mon": "Montag",
+        "tue": "Dienstag",
+        "wed": "Mittwoch",
+        "thu": "Donnerstag",
+        "fri": "Freitag",
+        "sat": "Samstag",
+        "sun": "Sonntag"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "energy_state": {
+        "name": "Energiestatus",
+        "state": {
+          "starting": "Startet",
+          "cheap": "Günstiger Strom",
+          "solar": "PV-Überschuss",
+          "discharging": "Batterie entlädt",
+          "normal": "Normal",
+          "unknown": "Unbekannt"
+        }
+      },
+      "status": {
+        "name": "Status",
+        "state": {
+          "cheap": "Günstiger Strom",
+          "solar": "PV-Überschuss",
+          "guarantee": "Garantie",
+          "waiting": "Wartet",
+          "battery": "Batterie entlädt",
+          "ready": "Fertig",
+          "unavailable": "Nicht verfügbar",
+          "disabled": "Steuerung aus",
+          "manual": "Manuell",
+          "grid_limit": "Netzgrenze",
+          "min_on": "Mindestlaufzeit",
+          "starting": "Startet"
+        }
+      }
+    },
+    "switch": {
+      "test_mode": {
+        "name": "Testmodus (nur protokollieren)"
+      },
+      "smart_control": {
+        "name": "Intelligente Steuerung"
+      }
+    }
+  }
+}

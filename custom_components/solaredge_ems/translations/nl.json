@@ -1,0 +1,271 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Energiebronnen",
+        "data": {
+          "grid_entity": "Sensor netvermogen",
+          "grid_positive": "Een positieve netwaarde betekent",
+          "battery_entity": "Sensor accuvermogen",
+          "battery_positive": "Een positieve accuwaarde betekent",
+          "soc_entity": "Accuniveau (optioneel)",
+          "solar_entity": "Zonvermogen (optioneel)",
+          "phases": "Netaansluiting",
+          "main_fuse": "Hoofdzekering per fase",
+          "current_l1": "Stroom L1 (optioneel)",
+          "current_l2": "Stroom L2 (optioneel)",
+          "current_l3": "Stroom L3 (optioneel)"
+        }
+      },
+      "prices": {
+        "title": "Prijzen en accu",
+        "data": {
+          "price_entity": "Prijssensor met een prijzenlijst",
+          "energyzero_entry": "Of: EnergyZero-integratie",
+          "price_incl_vat": "Prijssensor is al de all-in prijs",
+          "price_costs": "Aanvullende kosten per kWh",
+          "price_vat": "Btw",
+          "battery_capacity": "Bruikbare accucapaciteit",
+          "charge_kw": "Maximaal accuvermogen",
+          "efficiency": "Rendement laden en ontladen",
+          "min_soc": "Accureserve",
+          "min_profit": "Minimale winst per kWh"
+        }
+      },
+      "behaviour": {
+        "title": "Gedrag",
+        "data": {
+          "charge_threshold": "Accu telt als ladend boven",
+          "discharge_threshold": "Accu telt als ontladend boven",
+          "surplus_threshold": "Netdrempel voor afname of overschot",
+          "full_soc": "Accu telt als vol vanaf",
+          "stable_minutes": "Toestand moet stabiel zijn gedurende",
+          "protect_battery": "Accu beschermen tijdens garantieruns",
+          "discharge_limit_entity": "Ontlaadlimiet accu (voor bescherming)"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Al geconfigureerd"
+    }
+  },
+  "options": {
+    "step": {
+      "user": {
+        "title": "Energiebronnen",
+        "data": {
+          "grid_entity": "Sensor netvermogen",
+          "grid_positive": "Een positieve netwaarde betekent",
+          "battery_entity": "Sensor accuvermogen",
+          "battery_positive": "Een positieve accuwaarde betekent",
+          "soc_entity": "Accuniveau (optioneel)",
+          "solar_entity": "Zonvermogen (optioneel)",
+          "phases": "Netaansluiting",
+          "main_fuse": "Hoofdzekering per fase",
+          "current_l1": "Stroom L1 (optioneel)",
+          "current_l2": "Stroom L2 (optioneel)",
+          "current_l3": "Stroom L3 (optioneel)"
+        }
+      },
+      "prices": {
+        "title": "Prijzen en accu",
+        "data": {
+          "price_entity": "Prijssensor met een prijzenlijst",
+          "energyzero_entry": "Of: EnergyZero-integratie",
+          "price_incl_vat": "Prijssensor is al de all-in prijs",
+          "price_costs": "Aanvullende kosten per kWh",
+          "price_vat": "Btw",
+          "battery_capacity": "Bruikbare accucapaciteit",
+          "charge_kw": "Maximaal accuvermogen",
+          "efficiency": "Rendement laden en ontladen",
+          "min_soc": "Accureserve",
+          "min_profit": "Minimale winst per kWh"
+        }
+      },
+      "behaviour": {
+        "title": "Gedrag",
+        "data": {
+          "charge_threshold": "Accu telt als ladend boven",
+          "discharge_threshold": "Accu telt als ontladend boven",
+          "surplus_threshold": "Netdrempel voor afname of overschot",
+          "full_soc": "Accu telt als vol vanaf",
+          "stable_minutes": "Toestand moet stabiel zijn gedurende",
+          "protect_battery": "Accu beschermen tijdens garantieruns",
+          "discharge_limit_entity": "Ontlaadlimiet accu (voor bescherming)"
+        }
+      }
+    }
+  },
+  "config_subentries": {
+    "consumer": {
+      "entry_type": "Verbruiker",
+      "initiate_flow": {
+        "user": "Verbruiker toevoegen",
+        "reconfigure": "Verbruiker wijzigen"
+      },
+      "step": {
+        "user": {
+          "title": "Verbruiker",
+          "data": {
+            "name": "Naam",
+            "type": "Type",
+            "priority": "Prioriteit (1 gaat voor)",
+            "power": "Verwacht vermogen",
+            "phase": "Aangesloten op",
+            "self_limiting": "Bewaakt zelf de hoofdzekering"
+          }
+        },
+        "on_off": {
+          "title": "Aan/uit",
+          "data": {
+            "entity": "Te bedienen entiteit"
+          }
+        },
+        "mode": {
+          "title": "Modus",
+          "data": {
+            "entity": "Te bedienen entiteit",
+            "run_option": "Optie om te draaien",
+            "stop_option": "Optie om te stoppen"
+          }
+        },
+        "setpoint": {
+          "title": "Instelwaarde",
+          "data": {
+            "entity": "Te bedienen entiteit",
+            "boost_value": "Waarde tijdens draaien",
+            "normal_value": "Normale waarde",
+            "hvac_mode": "Klimaatmodus (optioneel)",
+            "off_on_stop": "Klimaat uitzetten bij stoppen"
+          }
+        },
+        "rules": {
+          "title": "Regels",
+          "data": {
+            "run_cheap": "Draaien bij goedkope stroom",
+            "run_solar": "Draaien bij zonoverschot",
+            "min_on": "Minimale aantijd",
+            "min_off": "Minimale uittijd",
+            "stop_manual": "Ook stoppen als handmatig gestart",
+            "available_entity": "Alleen beschikbaar als deze entiteit (optioneel)",
+            "available_state": "deze status heeft",
+            "ready_times": "Klaar om (bv. 06:00, 20:00)",
+            "weekdays": "Op deze dagen",
+            "max_runtime": "Maximaal benodigde draaitijd",
+            "target_entity": "Doelsensor (optioneel)",
+            "target_value": "Klaar bij deze waarde",
+            "capacity_kwh": "Capaciteit, als het doel in procenten is",
+            "power_entity": "Vermogenssensor (optioneel)",
+            "probe_seconds": "Vol-controle na (0 = uit)",
+            "probe_power": "Vol als verbruik lager is dan",
+            "probe_hours": "Opnieuw controleren na",
+            "start_action": "Extra actie bij start, bv. apparaat wekken (optioneel)",
+            "action_delay": "Wachttijd vóór die actie",
+            "stop_action": "Extra actie bij stop (optioneel)"
+          }
+        }
+      },
+      "error": {
+        "invalid_time": "Gebruik UU:MM, gescheiden door komma's"
+      },
+      "abort": {
+        "reconfigure_successful": "Opgeslagen"
+      }
+    }
+  },
+  "selector": {
+    "grid_positive": {
+      "options": {
+        "export": "Teruglevering",
+        "import": "Afname"
+      }
+    },
+    "battery_positive": {
+      "options": {
+        "charging": "Laden",
+        "discharging": "Ontladen"
+      }
+    },
+    "phases": {
+      "options": {
+        "1": "1 fase",
+        "3": "3 fasen"
+      }
+    },
+    "phase": {
+      "options": {
+        "all": "1-fase installatie of alle fasen",
+        "l1": "L1",
+        "l2": "L2",
+        "l3": "L3"
+      }
+    },
+    "type": {
+      "options": {
+        "on_off": "Aan/uit-schakelaar",
+        "mode": "Keuzelijst (modi)",
+        "setpoint": "Instelwaarde (klimaat of getal)"
+      }
+    },
+    "hvac_mode": {
+      "options": {
+        "heat": "Verwarmen",
+        "cool": "Koelen",
+        "heat_cool": "Verwarmen/koelen",
+        "auto": "Auto",
+        "dry": "Drogen"
+      }
+    },
+    "weekdays": {
+      "options": {
+        "mon": "maandag",
+        "tue": "dinsdag",
+        "wed": "woensdag",
+        "thu": "donderdag",
+        "fri": "vrijdag",
+        "sat": "zaterdag",
+        "sun": "zondag"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "energy_state": {
+        "name": "Energiestatus",
+        "state": {
+          "starting": "Opstarten",
+          "cheap": "Goedkope stroom",
+          "solar": "Zonoverschot",
+          "discharging": "Accu ontlaadt",
+          "normal": "Normaal",
+          "unknown": "Onbekend"
+        }
+      },
+      "status": {
+        "name": "Status",
+        "state": {
+          "cheap": "Goedkope stroom",
+          "solar": "Zonoverschot",
+          "guarantee": "Garantie",
+          "waiting": "Wacht",
+          "battery": "Accu ontlaadt",
+          "ready": "Klaar",
+          "unavailable": "Niet beschikbaar",
+          "disabled": "Slim sturen uit",
+          "manual": "Handmatig",
+          "grid_limit": "Netlimiet",
+          "min_on": "Minimale aantijd",
+          "starting": "Opstarten"
+        }
+      }
+    },
+    "switch": {
+      "test_mode": {
+        "name": "Proefstand (alleen loggen)"
+      },
+      "smart_control": {
+        "name": "Slim sturen"
+      }
+    }
+  }
+}

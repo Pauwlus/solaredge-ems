@@ -1,0 +1,15 @@
+{
+  "domain": "solaredge_ems",
+  "name": "SolarEdge EMS",
+  "after_dependencies": ["energyzero"],
+  "codeowners": ["@Pauwlus"],
+  "config_flow": true,
+  "dependencies": ["frontend", "http"],
+  "documentation": "https://github.com/Pauwlus/solaredge-ems",
+  "integration_type": "hub",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/Pauwlus/solaredge-ems/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "0.1.0"
+}
